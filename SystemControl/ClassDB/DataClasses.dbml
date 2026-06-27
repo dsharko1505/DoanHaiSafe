@@ -1,0 +1,576 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="DoAnAIDung" Class="DataClassesDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="dbo.CalendarWork" Member="CalendarWorks">
+    <Type Name="CalendarWork">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="StartTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EndTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Place" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Category" Member="Categories">
+    <Type Name="Category">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="[Order]" Member="Order" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TypeID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ModuleID" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="CountdownDates" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Category_MeetingInvitation" Member="MeetingInvitations" ThisKey="ID" OtherKey="CategoryID" Type="MeetingInvitation" />
+      <Association Name="Category_MultiMedia" Member="MultiMedias" ThisKey="ID" OtherKey="CategoryID" Type="MultiMedia" />
+      <Association Name="Category_Notification" Member="Notifications" ThisKey="ID" OtherKey="CategoryID" Type="Notification" />
+      <Association Name="Category_Service" Member="Services" ThisKey="ID" OtherKey="TypeID" Type="Service" />
+      <Association Name="Category_Estate" Member="Estates" ThisKey="ID" OtherKey="CategoryID" Type="Estate" />
+      <Association Name="Category_Text" Member="Texts" ThisKey="ID" OtherKey="CategoryID" Type="Text" />
+      <Association Name="Category_Text1" Member="Texts1" ThisKey="ID" OtherKey="FolderID" Type="Text" />
+      <Association Name="Category_Text2" Member="Texts2" ThisKey="ID" OtherKey="TextSourceID" Type="Text" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Comment" Member="Comments">
+    <Type Name="Comment">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="IDObject" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IDModule" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Customer" Member="Customers">
+    <Type Name="Customer">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Fullname" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Company" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Gender" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Birthday" Type="System.DateTime" DbType="SmallDateTime" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="IsPartner" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Customer_Service" Member="Services" ThisKey="ID" OtherKey="CustomerID" Type="Service" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Discussion" Member="Discussions">
+    <Type Name="Discussion">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.EstateTask" Member="EstateTasks">
+    <Type Name="EstateTask">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TypeID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EstateID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="DateOfExecution" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ChangeStatus" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ManagerID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="NameTo" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="AddressTo" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="PhoneTo" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="EmailTo" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Estate_EstateTask" Member="Estate" ThisKey="EstateID" OtherKey="ID" Type="Estate" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Leader" Member="Leaders">
+    <Type Name="Leader">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FullName" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NChar(500)" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Leader_MeetingInvitation" Member="MeetingInvitations" ThisKey="ID" OtherKey="LeaderID" Type="MeetingInvitation" />
+      <Association Name="Leader_Notification" Member="Notifications" ThisKey="ID" OtherKey="LeaderID" Type="Notification" />
+    </Type>
+  </Table>
+  <Table Name="dbo.MeetingInvitation" Member="MeetingInvitations">
+    <Type Name="MeetingInvitation">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="LeaderID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Number" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="UnitSent" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="SignDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="MeetingDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Place" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Time" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="IsInstant" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PublishBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="PublishDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EvictionBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EvictionDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Category_MeetingInvitation" Member="Category" ThisKey="CategoryID" OtherKey="ID" Type="Category" IsForeignKey="true" />
+      <Association Name="Leader_MeetingInvitation" Member="Leader" ThisKey="LeaderID" OtherKey="ID" Type="Leader" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Message" Member="Messages">
+    <Type Name="Message">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="UserID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ObjectID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ModuleID" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Link" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Status" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="[Level]" Member="Level" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="User_Message" Member="User" ThisKey="UserID" OtherKey="ID" Type="User" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.MultiMedia" Member="MultiMedias">
+    <Type Name="MultiMedia">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ModuleID" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Category_MultiMedia" Member="Category" ThisKey="CategoryID" OtherKey="ID" Type="Category" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Notification" Member="Notifications">
+    <Type Name="Notification">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="LeaderID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Number" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="UnitSent" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="SignDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="IsInstant" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PublishBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="PublishDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EvictionBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EvictionDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Category_Notification" Member="Category" ThisKey="CategoryID" OtherKey="ID" Type="Category" IsForeignKey="true" />
+      <Association Name="Leader_Notification" Member="Leader" ThisKey="LeaderID" OtherKey="ID" Type="Leader" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Project" Member="Projects">
+    <Type Name="Project">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Report" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ReportFile" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="StartDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FinishedDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EndBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EndDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReportBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ReportDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Project_Work" Member="Works" ThisKey="ID" OtherKey="ProjectID" Type="Work" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Service" Member="Services">
+    <Type Name="Service">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="TypeID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IsRent" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="StartDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EndDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CustomerID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Number" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="TotalPrice" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="Status" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Category_Service" Member="Category" ThisKey="TypeID" OtherKey="ID" Type="Category" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="Customer_Service" Member="Customer" ThisKey="CustomerID" OtherKey="ID" Type="Customer" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.SystemLog" Member="SystemLogs">
+    <Type Name="SystemLog">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Username" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="IDAddress" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Time" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Action" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.SystemSetting" Member="SystemSettings">
+    <Type Name="SystemSetting">
+      <Column Name="ID" Type="System.String" DbType="NVarChar(100) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="[Order]" Member="Order" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModuleID" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Type" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Limit" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Value" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.[User]" Member="Users">
+    <Type Name="User">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Username" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Fullname" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Position" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Gender" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Birthday" Type="System.DateTime" DbType="SmallDateTime" CanBeNull="true" />
+      <Column Name="Avatar" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="GroupID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TypeID" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Updated" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CheckOnline" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="User_Message" Member="Messages" ThisKey="ID" OtherKey="UserID" Type="Message" />
+      <Association Name="User_User_Permission" Member="User_Permissions" ThisKey="ID" OtherKey="UserID" Type="User_Permission" />
+      <Association Name="User_UserChat" Member="UserChats" ThisKey="ID" OtherKey="FromUserID" Type="UserChat" />
+      <Association Name="User_UserInObject" Member="UserInObjects" ThisKey="ID" OtherKey="UserID" Type="UserInObject" />
+      <Association Name="User_Work" Member="Works" ThisKey="ID" OtherKey="MainResponsibleID" Type="Work" />
+      <Association Name="User_WorkSchedule" Member="WorkSchedules" ThisKey="ID" OtherKey="MainResponsibleID" Type="WorkSchedule" />
+      <Association Name="User_WorkScheduleDetail" Member="WorkScheduleDetails" ThisKey="ID" OtherKey="MainResponsibleID" Type="WorkScheduleDetail" />
+      <Association Name="User_VacationTime" Member="VacationTimes" ThisKey="ID" OtherKey="UserID" Type="VacationTime" />
+      <Association Name="User_BusinessCard" Member="BusinessCards" ThisKey="ID" OtherKey="ResponsibleID" Type="BusinessCard" />
+      <Association Name="User_Text" Member="Texts" ThisKey="ID" OtherKey="IDUserCreateWork" Type="Text" />
+      <Association Name="UserGroup_User" Member="UserGroup" ThisKey="GroupID" OtherKey="ID" Type="UserGroup" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.User_Permission" Member="User_Permissions">
+    <Type Name="User_Permission">
+      <Column Name="UserID" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="PermissionID" Type="System.String" DbType="NVarChar(100) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Association Name="User_User_Permission" Member="User" ThisKey="UserID" OtherKey="ID" Type="User" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserChat" Member="UserChats">
+    <Type Name="UserChat">
+      <Column Name="SendTime" Type="System.DateTime" DbType="DateTime NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="FromUserID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ToUserID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TimeView" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GroupChatID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="User_UserChat" Member="User" ThisKey="FromUserID" OtherKey="ID" Type="User" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserGroup" Member="UserGroups">
+    <Type Name="UserGroup">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="[Order]" Member="Order" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ParentID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="UserGroup_User" Member="Users" ThisKey="ID" OtherKey="GroupID" Type="User" />
+      <Association Name="UserGroup_BusinessCard" Member="BusinessCards" ThisKey="ID" OtherKey="UserGroupID" Type="BusinessCard" />
+      <Association Name="UserGroup_Text" Member="Texts" ThisKey="ID" OtherKey="HardCopyID" Type="Text" />
+      <Association Name="UserGroup_Text1" Member="Texts1" ThisKey="ID" OtherKey="WritingPlaceID" Type="Text" />
+      <Association Name="UserGroup_Text2" Member="Texts2" ThisKey="ID" OtherKey="PluslishPlaceID" Type="Text" />
+      <Association Name="UserGroup_Text3" Member="Texts3" ThisKey="ID" OtherKey="ReceivePlaceID" Type="Text" />
+    </Type>
+  </Table>
+  <Table Name="dbo.UserInObject" Member="UserInObjects">
+    <Type Name="UserInObject">
+      <Column Name="UserID" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ObjectID" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ModuleID" Type="System.String" DbType="NVarChar(100) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Role" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="User_UserInObject" Member="User" ThisKey="UserID" OtherKey="ID" Type="User" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.VietNam" Member="VietNams">
+    <Type Name="VietNam">
+      <Column Name="ID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Ten" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="Loai" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="IDParent" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TrangChu" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="ThuTu" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="HinhAnh" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Association Name="VietNam_VietNam" Member="VietNams" ThisKey="ID" OtherKey="IDParent" Type="VietNam" />
+      <Association Name="VietNam_VietNam" Member="VietNam1" ThisKey="IDParent" OtherKey="ID" Type="VietNam" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.[Work]" Member="Works">
+    <Type Name="Work">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ProjectID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ParentID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TextID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="OriginID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MainResponsibleID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Report" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ReportFile" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="IsInstant" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="IsImportant" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="IsUnexpected" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="StartDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FinishedDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Evaluate" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PublishBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="PublishDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EvictionBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EvictionDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EndBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EndDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ReportBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ReportDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EvaluateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EvaluateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Project_Work" Member="Project" ThisKey="ProjectID" OtherKey="ID" Type="Project" IsForeignKey="true" />
+      <Association Name="User_Work" Member="User" ThisKey="MainResponsibleID" OtherKey="ID" Type="User" IsForeignKey="true" />
+      <Association Name="Text_Work" Member="Text" ThisKey="TextID" OtherKey="ID" Type="Text" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.WorkSchedule" Member="WorkSchedules">
+    <Type Name="WorkSchedule">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MainResponsibleID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Report" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="EffectiveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="WorkSchedule_WorkScheduleDetail" Member="WorkScheduleDetails" ThisKey="ID" OtherKey="ScheduleID" Type="WorkScheduleDetail" />
+      <Association Name="User_WorkSchedule" Member="User" ThisKey="MainResponsibleID" OtherKey="ID" Type="User" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.WorkScheduleDetail" Member="WorkScheduleDetails">
+    <Type Name="WorkScheduleDetail">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ScheduleID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CardID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MainResponsibleID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EffectiveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Content" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ContentTP" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ContentGD" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Files" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="FilesTP" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="FilesGD" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="StatusTP" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="StatusGD" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Report" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ReportFile" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="EvaluateText" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Evaluate" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EvaluateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="EvaluateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="User_WorkScheduleDetail" Member="User" ThisKey="MainResponsibleID" OtherKey="ID" Type="User" IsForeignKey="true" />
+      <Association Name="WorkSchedule_WorkScheduleDetail" Member="WorkSchedule" ThisKey="ScheduleID" OtherKey="ID" Type="WorkSchedule" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="BusinessCard_WorkScheduleDetail" Member="BusinessCard" ThisKey="CardID" OtherKey="ID" Type="BusinessCard" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.VacationTime" Member="VacationTimes">
+    <Type Name="VacationTime">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="UserID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DayOff" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Number" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="ASession" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Reason" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="BackDate" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ReviewID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ReviewTime" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="User_VacationTime" Member="User" ThisKey="UserID" OtherKey="ID" Type="User" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Estate" Member="Estates">
+    <Type Name="Estate">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Manufacturer" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Quantity" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="InstallationDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="WarrantyDays" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ManagerIDs" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Estate_EstateTask" Member="EstateTasks" ThisKey="ID" OtherKey="EstateID" Type="EstateTask" />
+      <Association Name="Category_Estate" Member="Category" ThisKey="CategoryID" OtherKey="ID" Type="Category" IsForeignKey="true" DeleteRule="CASCADE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.BusinessCard" Member="BusinessCards">
+    <Type Name="BusinessCard">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ProductID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="LabelID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="StatusID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DateInOut" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="DateEffect" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="FullName" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Note" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ThonXom" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="IDPhuongXa" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IDQuanHuyen" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IDTinhThanh" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="UserGroupID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ResponsibleID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="AllowedEdit" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="BusinessCard_WorkScheduleDetail" Member="WorkScheduleDetails" ThisKey="ID" OtherKey="CardID" Type="WorkScheduleDetail" />
+      <Association Name="User_BusinessCard" Member="User" ThisKey="ResponsibleID" OtherKey="ID" Type="User" IsForeignKey="true" />
+      <Association Name="UserGroup_BusinessCard" Member="UserGroup" ThisKey="UserGroupID" OtherKey="ID" Type="UserGroup" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Text" Member="Texts">
+    <Type Name="Text">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="GroupID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="[Order]" Member="Order" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="HardCopyID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ReceivePlaceID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SendPlace" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ReceivePlace" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="SendDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Number" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="FolderID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="WritingPlaceID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PluslishPlaceID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PlublishPlace" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="InDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SignPerson" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="SignDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TextSourceID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Deadline" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Attachments" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="InternalNote" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="IDUserCreateWork" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Views" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ModifyBy" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Text_Work" Member="Works" ThisKey="ID" OtherKey="TextID" Type="Work" />
+      <Association Name="Category_Text" Member="Category" ThisKey="CategoryID" OtherKey="ID" Type="Category" IsForeignKey="true" />
+      <Association Name="Category_Text1" Member="Category1" ThisKey="FolderID" OtherKey="ID" Type="Category" IsForeignKey="true" />
+      <Association Name="Category_Text2" Member="Category2" ThisKey="TextSourceID" OtherKey="ID" Type="Category" IsForeignKey="true" />
+      <Association Name="User_Text" Member="User" ThisKey="IDUserCreateWork" OtherKey="ID" Type="User" IsForeignKey="true" DeleteRule="CASCADE" />
+      <Association Name="UserGroup_Text" Member="UserGroup" ThisKey="HardCopyID" OtherKey="ID" Type="UserGroup" IsForeignKey="true" />
+      <Association Name="UserGroup_Text1" Member="UserGroup1" ThisKey="WritingPlaceID" OtherKey="ID" Type="UserGroup" IsForeignKey="true" />
+      <Association Name="UserGroup_Text2" Member="UserGroup2" ThisKey="PluslishPlaceID" OtherKey="ID" Type="UserGroup" IsForeignKey="true" />
+      <Association Name="UserGroup_Text3" Member="UserGroup3" ThisKey="ReceivePlaceID" OtherKey="ID" Type="UserGroup" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Function Name="dbo.SystemLog_DeleteIfLagre" Method="SystemLog_DeleteIfLagre">
+    <Parameter Name="Limit" Parameter="limit" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>

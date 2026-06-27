@@ -1,0 +1,18 @@
+body{background:#f4f4f4;border:1px solid #d1d1d1;border-top:0;border-bottom:0;}
+.load-message{height:calc(100vh - 70px);overflow:auto;}
+.load-message iframe{height:calc(100vh - 70px);}
+.form-chat {overflow:hidden;box-sizing:border-box;position:relative;height:70px;padding-top:5px;}
+.form-chat .txt{width:calc(100% - 70px);border:1px solid #dfdfdf;border-left:0;background:#fff;float:left;box-sizing:border-box;height:100%;}
+.form-chat .button{width:60px;float:left;box-sizing:border-box;height:100%;margin-left:5px;overflow:hidden;}
+.form-chat .btn{width:100%;box-sizing:border-box;display:block;}
+.form-chat .btn.fa{height:28px;}
+.form-chat .btn+.btn{margin-top:8%;}
+.message-item{overflow:hidden;padding:5px 10px;position:relative;}
+.message-item img{border-radius:100%;}
+.message-item p{border-radius:20px;color:#3f3f3f;font-size:13px;padding:3px 10px;max-width:calc(100% - 50px)}
+.message-item.me img{float:left;}
+.message-item.not-me img{float:right;}
+.message-item.me p{float:left;margin-left:5px;background:#fff;}
+.message-item.not-me p{float:right;margin-right:5px;background:#eb9f81;color:#fff;}
+.message-item small{font-size:11px;color:#6f6f6f;font-family:arial;position:absolute;bottom:0;left:50px;}
+.message-item .viewed{display:none;}

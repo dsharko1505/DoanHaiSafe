@@ -1,0 +1,662 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="View_MasterPage" %>
+<%@ Register Src="~/View/UserControl/NavSidebar.ascx" TagPrefix="uc1" TagName="NavSidebar" %>
+<%@ Register Src="~/View/UserControl/NavHeader.ascx" TagPrefix="uc1" TagName="NavHeader" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>    
+    <link rel="icon" href="/css/img/logo.png" type="image/png" />        
+    <link href="/Assets/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet"/>    
+    <link rel="stylesheet" href="/Assets/font-awesome/css/font-awesome.min.css"/>            
+    <link rel="preload" href="/Assets/icheck/skins/all.css" />    
+    <link rel="preload" href="/Assets/source/jquery.fancybox.min.css" type="text/css" media="screen" />    
+    <link href="/css/custom.min.css?v=4" rel="stylesheet"/>
+    <link href="/css/style.css?v=2" rel="stylesheet"/>
+    <link href="/css/usersonline.css" rel="stylesheet"/>
+    
+    <style>
+        .nav-md .container.body .right_col { 
+            min-height: 100vh; 
+        }
+        
+        @media (min-width: 992px) {
+            /* BỘ LỌC TỐI THƯỢNG: Ép cả cột ngoài và cột trong của sidebar lên tầng cao nhất, chống mọi lớp phủ đè */
+            .left_col, .col-md-3.left_col {
+                position: fixed !important; 
+                top: 0; 
+                bottom: 0; 
+                left: 0;
+                /* Đã XÓA width: 230px ở đây để nó không bị ghim chết cứng */
+                height: 100vh; 
+                z-index: 999999 !important; /* Siêu Z-Index đè bẹp mọi khiên tàng hình */
+                pointer-events: auto !important; /* Khôi phục quyền tương tác chuột tuyệt đối */
+            }
+
+            /* CHỈ rộng 230px và có thanh cuộn khi ĐANG MỞ RỘNG (nav-md) */
+            body.nav-md .left_col, body.nav-md .col-md-3.left_col {
+                width: 230px !important;
+                overflow-y: auto; 
+            }
+
+            /* CHỈ rộng 70px và thả rông khi ĐANG THU GỌN (nav-sm) để menu con popup ra ngoài */
+            body.nav-sm .left_col, body.nav-sm .col-md-3.left_col {
+                width: 70px !important;
+                overflow: visible !important;
+            }
+
+            .left_col::-webkit-scrollbar { 
+                width: 5px; 
+            }
+            .left_col::-webkit-scrollbar-track { 
+                background: transparent; 
+            }
+            .left_col::-webkit-scrollbar-thumb { 
+                background: rgba(255, 255, 255, 0.2); 
+                border-radius: 5px; 
+            }
+            .left_col::-webkit-scrollbar-thumb:hover { 
+                background: rgba(255, 255, 255, 0.4); 
+            }
+        }
+    </style>
+
+    <style>
+        /* CSS FIX KHUNG CHAT CAKEAI */
+        div[id^="CakeAIChatbotApp"] ul, 
+        .cakeai-message-content ul, 
+        .cakeai-bubble ul {
+            list-style-type: disc !important; 
+            margin-left: 20px !important; 
+            padding-left: 10px !important; 
+            margin-bottom: 10px !important;
+        }
+        div[id^="CakeAIChatbotApp"] li, 
+        .cakeai-message-content li, 
+        .cakeai-bubble li {
+            margin-bottom: 8px !important; 
+            line-height: 1.5 !important; 
+            display: list-item !important;
+        }
+    </style>
+
+    <style>
+        .btn-primary { 
+            background-color: #1877f2 !important; 
+            border-color: #1877f2 !important; 
+            border-radius: 6px !important; 
+            font-weight: 600 !important; 
+            padding: 8px 20px !important; 
+            box-shadow: 0 4px 10px rgba(24, 119, 242, 0.2) !important; 
+            transition: all 0.3s ease !important; 
+        }
+        .btn-primary:hover { 
+            background-color: #166fe5 !important; 
+            transform: translateY(-2px) !important; 
+            box-shadow: 0 6px 15px rgba(24, 119, 242, 0.3) !important; 
+        }
+        .form-control { 
+            border-radius: 6px !important; 
+            border: 1px solid #cbd5e1 !important; 
+            padding: 10px 15px !important; 
+            height: 40px !important; 
+            box-shadow: none !important; 
+            color: #334155 !important; 
+            transition: all 0.3s ease !important; 
+        }
+        .form-control:focus { 
+            border-color: #1877f2 !important; 
+            box-shadow: 0 0 0 3px rgba(24, 119, 242, 0.15) !important; 
+        }
+        
+        .nav-tabs { 
+            border-bottom: 2px solid #e2e8f0 !important; 
+            margin-bottom: 20px !important; 
+        }
+        .nav-tabs > li > a { 
+            border: none !important; 
+            background: transparent !important; 
+            color: #64748b !important; 
+            font-weight: 600 !important; 
+            font-size: 14px !important; 
+            padding: 12px 20px !important; 
+            margin-right: 5px !important; 
+            border-bottom: 2px solid transparent !important; 
+            margin-bottom: -2px !important; 
+            border-radius: 0 !important; 
+            transition: all 0.2s ease !important; 
+        }
+        .nav-tabs > li > a:hover { 
+            color: #1877f2 !important; 
+            background: transparent !important; 
+        }
+        .nav-tabs > li.active > a, 
+        .nav-tabs > li.active > a:focus, 
+        .nav-tabs > li.active > a:hover { 
+            color: #1877f2 !important; 
+            border: none !important; 
+            border-bottom: 2px solid #1877f2 !important; 
+            background: transparent !important; 
+        }
+
+        .table .btn { 
+            margin-bottom: 0 !important; 
+        }
+        .btn-warning { 
+            background-color: #fff7ed !important; 
+            color: #ea580c !important; 
+            border: none !important; 
+            border-radius: 6px !important; 
+            padding: 6px 12px !important; 
+            box-shadow: none !important; 
+            transition: all 0.2s !important; 
+        }
+        .btn-warning:hover { 
+            background-color: #ffedd5 !important; 
+        }
+        .btn-info { 
+            background-color: #f0f9ff !important; 
+            color: #0284c7 !important; 
+            border: none !important; 
+            border-radius: 6px !important; 
+            padding: 6px 12px !important; 
+            box-shadow: none !important; 
+            transition: all 0.2s !important; 
+        }
+        .btn-info:hover { 
+            background-color: #e0f2fe !important; 
+        }
+        .btn-danger { 
+            background-color: #fef2f2 !important; 
+            color: #dc2626 !important; 
+            border: none !important; 
+            border-radius: 6px !important; 
+            padding: 6px 12px !important; 
+            box-shadow: none !important; 
+            transition: all 0.2s !important; 
+        }
+        .btn-danger:hover { 
+            background-color: #fee2e2 !important; 
+        }
+
+        .table-bordered { 
+            border: none !important; 
+        }
+        .table > thead > tr > th { 
+            background-color: #f8fafc !important; 
+            color: #475569 !important; 
+            font-weight: 600 !important; 
+            border-bottom: 2px solid #e2e8f0 !important; 
+            border-top: none !important; 
+            padding: 14px 12px !important; 
+            text-transform: uppercase; 
+            font-size: 13px; 
+        }
+        .table > tbody > tr > td { 
+            vertical-align: middle !important; 
+            padding: 14px 12px !important; 
+            color: #334155 !important; 
+            border-color: #e2e8f0 !important; 
+        }
+        .table-striped > tbody > tr:nth-of-type(odd) { 
+            background-color: #f8fafc !important; 
+        }
+        .table > tbody > tr:hover { 
+            background-color: #f1f5f9 !important; 
+        } 
+    </style>
+
+    <style>
+        body.nav-md, 
+        .container.body, 
+        .container.body .col-md-3.left_col, 
+        .left_col, 
+        .nav_title, 
+        .main_menu_side, 
+        .sidebar-footer { 
+            background: #ffffff !important; 
+            background-color: #ffffff !important; 
+        }
+        .container.body .col-md-3.left_col { 
+            border-right: 1px solid #eef2f5 !important; 
+        }
+        .right_col { 
+            background: #f4f7f6 !important; 
+        }
+        .site_title, 
+        .site_title i, 
+        .site_title span { 
+            color: #0b3a82 !important; 
+            text-shadow: none !important; 
+            font-weight: 800 !important; 
+        }
+
+        .nav.side-menu > li > a { 
+            color: #64748b !important; 
+            text-shadow: none !important; 
+            background: transparent !important; 
+            font-weight: 500 !important; 
+        }
+        .nav.side-menu > li > a i { 
+            color: #94a3b8 !important; 
+        }
+        .nav.side-menu > li > a:hover { 
+            background: #f8fafc !important; 
+            color: #1877f2 !important; 
+        }
+        .nav.side-menu > li.active > a { 
+            background: #eef2fa !important; 
+            color: #1877f2 !important; 
+            border-left: 4px solid #1877f2 !important; 
+            border-right: none !important; 
+            box-shadow: none !important; 
+            text-shadow: none !important; 
+            font-weight: 600 !important; 
+        }
+        .nav.side-menu > li.active > a i { 
+            color: #1877f2 !important; 
+        }
+        .nav.side-menu > li > a span.fa-chevron-down { 
+            color: #94a3b8 !important; 
+        }
+        .nav.side-menu > li.active > a span.fa-chevron-down { 
+            color: #1877f2 !important; 
+        }
+        .nav.side-menu > li.active > a span.fa-chevron-down:before { 
+            content: "\f077" !important; 
+        } 
+
+        /* Giao diện Menu con */
+        .nav.child_menu { 
+            background: #ffffff !important; 
+            border-left: 2px solid #eef2f5; 
+            margin-left: 25px; 
+            box-shadow: none !important; 
+        }
+        .nav.child_menu > li > a { 
+            color: #64748b !important; 
+            padding-left: 15px !important; 
+        }
+        .nav.child_menu > li > a:hover { 
+            color: #1877f2 !important; 
+            background: transparent !important; 
+        }
+        .nav.child_menu > li.active > a, 
+        .nav.child_menu > li.current-page > a { 
+            color: #1877f2 !important; 
+            font-weight: 700 !important; 
+            background: transparent !important; 
+        }
+        .nav.child_menu > li.current-page > a:before { 
+            content: "•"; 
+            color: #1877f2; 
+            font-size: 20px; 
+            position: absolute; 
+            left: -12px; 
+            top: 2px; 
+        }
+
+        /* ===== FIX LỖI THU GỌN MENU (NAV-SM) ===== */
+        .nav-sm .nav.side-menu > li { 
+            position: relative; 
+        }
+        .nav-sm .nav.side-menu > li > a { 
+            text-align: center !important; 
+            padding: 12px 5px !important; 
+            font-size: 10px !important; 
+            white-space: nowrap !important; 
+            overflow: hidden !important; 
+            text-overflow: ellipsis !important; 
+            color: #64748b !important; 
+        }
+        .nav-sm .nav.side-menu > li > a i { 
+            font-size: 22px !important; 
+            margin-bottom: 6px !important; 
+            display: block !important; 
+            width: 100% !important; 
+        }
+        .nav-sm .nav.side-menu > li > a span[class*="fa-chevron"] { 
+            display: none !important; 
+        }
+        .nav-sm .nav.side-menu > li.active > a { 
+            background: #eef2fa !important; 
+            color: #1877f2 !important; 
+            border-left: none !important; 
+            border-radius: 8px !important; 
+            margin: 0 5px !important; 
+        }
+        
+        body.nav-sm .nav.side-menu > li:hover .child_menu { 
+            display: block !important; 
+            position: absolute; 
+            top: 0; 
+            left: 100%; 
+            width: 230px; 
+            z-index: 10000; 
+            background: #ffffff !important; 
+            box-shadow: 4px 4px 15px rgba(0,0,0,0.1) !important; 
+            border: 1px solid #eef2f5 !important; 
+            border-radius: 0 8px 8px 0 !important; 
+            margin-left: 0 !important; 
+        }
+    </style>
+
+    <script type="text/javascript" src="/Assets/js/jquery-1.11.1.min.js"></script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <title>Hệ thống HaiSafe</title>
+
+
+    <style type="text/css">
+        /* =========================
+           HaiSafe - Font đồng bộ toàn hệ thống
+           Dùng font giống trang Hướng dẫn nhanh
+        ========================= */
+        html, body,
+        body .container,
+        body .right_col,
+        body .left_col,
+        body .nav_menu,
+        body .x_panel,
+        body .x_title,
+        body .x_content,
+        body .page-title,
+        body .page-title h1,
+        body .page-title h2,
+        body .page-title h3,
+        body .form-control,
+        body input,
+        body select,
+        body textarea,
+        body button,
+        body .btn,
+        body table,
+        body th,
+        body td,
+        body .nav.side-menu > li > a,
+        body .child_menu li a,
+        body .menu_section,
+        body .site_title,
+        body .profile_info,
+        body .media-body,
+        body .card,
+        body .card *,
+        body .hai-dashboard,
+        body .hai-dashboard *,
+        body .haisafe-doc-page,
+        body .haisafe-doc-page *,
+        body .process-page,
+        body .process-page *,
+        body .video-thumb,
+        body .video-thumb *,
+        body .news-img,
+        body .news-img * {
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
+            letter-spacing: 0 !important;
+        }
+
+        body {
+            font-size: 14px;
+            font-weight: 400;
+            color: #334155;
+        }
+
+        body h1,
+        body h2,
+        body h3,
+        body h4,
+        body h5,
+        body h6,
+        body .page-title h3,
+        body .x_title h2,
+        body .x_title h3,
+        body .x_title h4,
+        body .hai-hero h1,
+        body .doc-hero h3,
+        body .doc-title,
+        body .hai-card-title,
+        body .section-title {
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
+            font-weight: 600 !important;
+            letter-spacing: 0 !important;
+        }
+
+        body p,
+        body span,
+        body label,
+        body a,
+        body li,
+        body div,
+        body small,
+        body .doc-meta,
+        body .hai-card-subtitle,
+        body .hai-stat-desc {
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
+        }
+
+        body .btn,
+        body .form-control,
+        body .nav-tabs > li > a,
+        body select,
+        body option {
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
+            font-weight: 500 !important;
+        }
+
+        body table thead th {
+            font-weight: 600 !important;
+        }
+
+        body table tbody td {
+            font-weight: 400 !important;
+        }
+
+        body .hai-stat-label,
+        body .hai-chip,
+        body .hai-tag,
+        body .doc-badge {
+            font-weight: 500 !important;
+        }
+
+        body .hai-stat-value {
+            font-weight: 600 !important;
+        }
+
+
+        /* =========================
+           HaiSafe - Khôi phục font icon
+           Không áp font chữ thường lên FontAwesome/Glyphicon
+        ========================= */
+        body .fa,
+        body .fa:before,
+        body .fa:after,
+        body i.fa,
+        body span.fa,
+        body a .fa,
+        body button .fa {
+            font-family: FontAwesome !important;
+            font-weight: normal !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+        }
+
+        body .glyphicon,
+        body .glyphicon:before,
+        body .glyphicon:after,
+        body i.glyphicon,
+        body span.glyphicon {
+            font-family: "Glyphicons Halflings" !important;
+            font-weight: normal !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+        }
+
+        body [class^="fa-"],
+        body [class*=" fa-"] {
+            font-family: FontAwesome !important;
+            font-weight: normal !important;
+            font-style: normal !important;
+        }
+    </style>
+
+</head>
+<body class="nav-md">
+    <form id="form1" autocomplete="off" runat="server">      
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+    <div class="container body">
+    <div class="main_container">  
+        <uc1:NavSidebar runat="server" id="NavSidebar" />
+        <uc1:NavHeader runat="server" id="NavHeader" />
+        <div class="right_col" role="main">    
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">        
+            </asp:ContentPlaceHolder>        
+        </div>
+        <footer>
+            <img src="/css/img/logo.png" height="24" style="position:relative;" /> Hệ thống HaiSafe .
+            <div class="clearfix"></div>
+        </footer>
+    </div>
+    </div>
+
+        <script type="text/javascript" src="/Assets/bootstrap/dist/js/bootstrap.min.js"></script>                                                 
+        <script type="text/javascript" src="/ckeditor/ckeditor.js"></script>
+        <script type="text/javascript" src="/ckfinder/ckfinder.js"></script>
+        <link rel="stylesheet" href="/Assets/jquery-ui/jquery-ui.min.css?v=2" />
+        <script type="text/javascript" src="/Assets/jquery-ui/jquery-ui.min.js?v=2"></script>    
+        <script type="text/javascript" src="/Assets/source/jquery.fancybox.min.js"></script>    
+        
+        <script type="text/javascript">            
+            function SetFileField(fileUrl, data) {
+                document.getElementById(data["selectActionData"]).value = fileUrl;
+            }
+
+            function fixHaiSafeMenu() {
+                var currentPath = window.location.pathname.toLowerCase() + window.location.search.toLowerCase();
+                var isMatched = false;
+
+                $('.side-menu li').removeClass('active current-page');
+                $('.child_menu').stop(true, true).hide();
+
+                $('.side-menu a').each(function () {
+                    var linkHref = $(this).attr('href');
+
+                    if (linkHref && linkHref !== '#' && linkHref !== '') {
+                        var relativeHref = linkHref.toLowerCase();
+
+                        if (relativeHref === "/" || relativeHref === "/home.html" || relativeHref === "/default.aspx") {
+                            if (currentPath === "/" || currentPath === "/home.html" || currentPath === "/default.aspx" || currentPath === "") {
+                                isMatched = true;
+                                $(this).parent('li').addClass('active');
+                            }
+                        }
+                        else if (currentPath.indexOf(relativeHref) > -1) {
+                            isMatched = true;
+                            if ($(this).closest('ul').hasClass('child_menu')) {
+                                $(this).parent('li').addClass('current-page');
+                                if (!$('body').hasClass('nav-sm')) {
+                                    $(this).closest('.child_menu').show();
+                                }
+                                $(this).closest('.child_menu').parent('li').addClass('active');
+                            } else {
+                                $(this).parent('li').addClass('active');
+                            }
+                        }
+                    }
+                });
+
+                if (!isMatched && (currentPath === "/" || currentPath === "/home.html" || currentPath === "/default.aspx" || currentPath === "")) {
+                    $('.side-menu > li:first-child').addClass('active');
+                }
+            }
+
+            $(document).ready(function () {
+                fixHaiSafeMenu();
+
+                $(".icon-calendar").click(function () {
+                    $(this).find("input").trigger("click");
+                });
+
+                $(".txtbirthday").datepicker({
+                    dateFormat: 'dd/mm/yy', defaultDate: new Date(1990, 0, 1), changeMonth: true, changeYear: true, yearRange: "-90:" + (new Date().getFullYear() - 18), showButtonPanel: true,
+                });
+
+                $(".datepicker").datepicker({
+                    dateFormat: 'dd/mm/yy', defaultDate: new Date(), changeMonth: true, changeYear: true, showButtonPanel: true,
+                });
+
+                $(document).on("input", ".numeric", function () {
+                    this.value = this.value.replace(/\D/g, '');
+                });
+
+                $.getScript("/Assets/icheck/icheck.js").done(function () {
+                    $('.skin-flat input').iCheck({ checkboxClass: 'icheckbox_flat-blue', radioClass: 'iradio_square-blue' });
+                });
+
+                $.getScript("/Assets/js/custom.min.js?v=2").done(function () {
+                    fixHaiSafeMenu();
+                });
+
+                $.ajax({
+                    type: "POST",
+                    url: "/Services/Messages.asmx/SendtoEMailService",
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function (response) { console.log("Goi mail thong bao dich vu thanh cong"); }
+                });
+
+                CKEDITOR.config.toolbar = [
+                    { name: 'document', groups: ['mode', 'document', 'doctools'], items: ['Source'] },
+                    { name: 'clipboard', groups: ['clipboard', 'undo'], items: ['Cut', 'Copy', 'Paste', 'PasteText', 'PasteFromWord', '-', 'RemoveFormat', 'Undo', 'Redo'] },
+                    { name: 'insert', items: ['Image', 'Iframe', 'Table', 'Link', 'Unlink'] }, '/',
+                    { name: 'styles', items: ['FontSize', 'Format'] },
+                    { name: 'basicstyles', groups: ['basicstyles', 'cleanup'], items: ['Bold', 'Italic', 'Strike', '-', 'TextColor', 'BGColor', '-', 'JustifyLeft', 'JustifyCenter', 'JustifyRight', 'JustifyBlock',] },
+                    { name: 'paragraph', groups: ['list', 'indent', 'blocks', 'align', 'bidi'], items: ['NumberedList', 'BulletedList', '-', 'Preview', 'Maximize'] },
+                ];
+            });
+
+            $(window).load(function () {
+                $("link").each(function () {
+                    if ($(this).attr("rel") == "preload") $(this).attr("rel", "stylesheet");
+                });
+                $('.fancybox').fancybox();
+                $('.show-fancybox').fancybox({
+                    toolbar: false, smallBtn: true, iframe: { css: { 'max-width': '1000px' } }, afterClose: function () { location.reload(); return; }
+                });
+                $(".youtube").fancybox({
+                    width: "100%", height: .8 * $(window).width() * 9 / 16, padding: 0, autoSize: !1, transitionIn: "elastic", transitionOut: "elastic", speedIn: 1500, speedOut: 1500
+                });
+                $(".previewer").fancybox({
+                    width: "90%", height: "90%", margin: 0, padding: 0, autoSize: !1, transitionIn: "elastic", transitionOut: "elastic", speedIn: 1500, speedOut: 1500
+                });
+            });
+
+            function BrowseServer(startupPath, functionData) {
+                var finder = new CKFinder();
+                finder.basePath = '/ckfinder/';
+                finder.startupPath = startupPath;
+                finder.selectActionFunction = SetFileField;
+                finder.selectActionData = functionData;
+                finder.selectThumbnailActionFunction = SetFileField;
+                finder.popup();
+            }
+        </script>
+        
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">        
+        </asp:ContentPlaceHolder>        
+
+        <script>
+            (function (w, d, s, o, f, js, fjs) {
+                w["CakeAIChatbotApp_widget"] = o; w[o] = w[o] || function () { (w[o].q = w[o].q || []).push(arguments); };
+                (js = d.createElement(s)), (fjs = d.getElementsByTagName(s)[0]);
+                js.id = o; js.src = f; js.async = 1; js.crossOrigin = "anonymous";
+                fjs.parentNode.insertBefore(js, fjs);
+            })(window, document, "script", "CakeAIChatbotApp", "https://chatbot.84soft.vn/index.min.js");
+            CakeAIChatbotApp("init", { token: "2eb17dee-f627-4000-9d98-8892829d152a" });
+        </script>
+    </form>
+</body>
+</html>

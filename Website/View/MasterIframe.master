@@ -1,0 +1,85 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterIframe.master.cs" Inherits="View_MasterIframe" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <!-- Meta, title, CSS, favicons, etc. -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>    
+       
+    <link href="/Assets/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet"/>    
+    <link rel="stylesheet" href="/Assets/font-awesome/css/font-awesome.min.css"/>            
+    <link rel="stylesheet" href="/Assets/icheck/skins/all.css" />    
+    <link rel="stylesheet" href="/Assets/source/jquery.fancybox.css?v=2.1.5" type="text/css" media="screen" />    
+    <link href="/css/custom.min.css?v=4" rel="stylesheet"/>
+    <link href="/css/style.css?v=2" rel="stylesheet"/>
+    <link href="/css/usersonline.css" rel="stylesheet"/>
+    <style>
+        .nav-md .container.body .right_col{min-height:100vh}
+    </style>
+    <script type="text/javascript" src="/Assets/js/jquery-1.11.1.min.js"></script>  
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body style="background:#f7f7f7;padding:20px;">
+    <form id="form1" autocomplete="off" runat="server">      
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+         <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">        
+            </asp:ContentPlaceHolder>       
+        <script type="text/javascript" src="/Assets/bootstrap/dist/js/bootstrap.min.js"></script>                                                 
+        <script type="text/javascript" src="/ckfinder/ckfinder.js"></script>
+        <link rel="stylesheet" href="/Assets/jquery-ui/jquery-ui.min.css?v=2" />
+        <script type="text/javascript" src="/Assets/jquery-ui/jquery-ui.min.js?v=2"></script>   
+        <script type="text/javascript">            
+            function SetFileField(fileUrl, data) {
+                document.getElementById(data["selectActionData"]).value = fileUrl;
+            }
+           
+            $(document).ready(function () {
+                $(".clos").click(function () {
+                    parent.jQuery.fancybox.close();
+                    if ($('.alert-success').length > 0)
+                        parent.location.reload();
+                });
+                
+                $(".btnedit").click(function () {
+                    window.parent.location = $(this).attr('href');
+                });
+                $(".icon-calendar").click(function () {
+                    $(this).find("input").trigger("click");
+                });
+                $(".txtbirthday").datepicker({
+                    dateFormat: 'dd/mm/yy',
+                    defaultDate: new Date(1990, 0, 1),
+                    changeMonth: true,
+                    changeYear: true,
+                    yearRange: "-90:" + (new Date().getFullYear() - 18),
+                    showButtonPanel: true,
+                });
+                $(".datepicker").datepicker({
+                    dateFormat: 'dd/mm/yy',
+                    defaultDate: new Date(),
+                    changeMonth: true,
+                    changeYear: true,
+                    //yearRange: "-90:" + (new Date().getFullYear() - 18),
+                    showButtonPanel: true,
+                });
+                $.getScript("/Assets/icheck/icheck.js")
+                    .done(function (script, textStatus) {
+                        $('.skin-flat input').iCheck({ checkboxClass: 'icheckbox_flat-blue', radioClass: 'iradio_square-blue' });
+
+                    }).fail(function (jqxhr, settings, exception) { });
+                $(document).on("input", ".numeric", function () {
+                    this.value = this.value.replace(/\D/g, '');
+                });
+                
+            });
+        </script>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">        
+        </asp:ContentPlaceHolder>      
+    </form>
+</body>
+</html>

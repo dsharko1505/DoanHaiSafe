@@ -1,0 +1,52 @@
+D:\Success\ERPMiniV2\SystemControl\obj\Debug\SystemControl.csprojResolveAssemblyReference.cache
+D:\Success\ERPMiniV2\SystemControl\bin\SystemControl.dll
+D:\Success\ERPMiniV2\SystemControl\bin\SystemControl.pdb
+D:\Success\ERPMiniV2\SystemControl\obj\Debug\SystemControl.dll
+D:\Success\ERPMiniV2\SystemControl\obj\Debug\SystemControl.pdb
+D:\Project2018\ERPMiniV2111\SystemControl\bin\SystemControl.dll
+D:\Project2018\ERPMiniV2111\SystemControl\bin\SystemControl.pdb
+D:\Project2018\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.csprojResolveAssemblyReference.cache
+D:\Project2018\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.dll
+D:\Project2018\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.pdb
+D:\Project2018\ERPMiniV2111\SystemControl\bin\SystemControl.dll.config
+F:\ERPMiniV2111\SystemControl\bin\SystemControl.dll.config
+F:\ERPMiniV2111\SystemControl\bin\SystemControl.dll
+F:\ERPMiniV2111\SystemControl\bin\SystemControl.pdb
+F:\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.dll
+F:\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.pdb
+F:\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.csprojResolveAssemblyReference.cache
+D:\Website\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.csproj.CoreCompileInputs.cache
+D:\Website\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.dll
+D:\Website\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.pdb
+D:\Website\ERPMiniV2111\SystemControl\bin\SystemControl.dll.config
+D:\Website\ERPMiniV2111\SystemControl\bin\SystemControl.dll
+D:\Website\ERPMiniV2111\SystemControl\bin\SystemControl.pdb
+D:\Website\ERPMiniV2111\SystemControl\obj\Debug\SystemControl.csproj.AssemblyReference.cache
+D:\Website\QLCVNNS\SystemControl\bin\SystemControl.dll.config
+D:\Website\QLCVNNS\SystemControl\bin\SystemControl.dll
+D:\Website\QLCVNNS\SystemControl\bin\SystemControl.pdb
+D:\Website\QLCVNNS\SystemControl\obj\Debug\SystemControl.csproj.AssemblyReference.cache
+D:\Website\QLCVNNS\SystemControl\obj\Debug\SystemControl.csproj.CoreCompileInputs.cache
+D:\Website\QLCVNNS\SystemControl\obj\Debug\SystemControl.dll
+D:\Website\QLCVNNS\SystemControl\obj\Debug\SystemControl.pdb
+D:\Website\QuanLyCongViec\SystemControl\bin\SystemControl.dll.config
+D:\Website\QuanLyCongViec\SystemControl\bin\SystemControl.dll
+D:\Website\QuanLyCongViec\SystemControl\bin\SystemControl.pdb
+D:\Website\QuanLyCongViec\SystemControl\obj\Debug\SystemControl.csproj.CoreCompileInputs.cache
+D:\Website\QuanLyCongViec\SystemControl\obj\Debug\SystemControl.dll
+D:\Website\QuanLyCongViec\SystemControl\obj\Debug\SystemControl.pdb
+D:\Website\QuanLyCongViec\SystemControl\obj\Debug\SystemControl.csproj.AssemblyReference.cache
+D:\Website\DoAnAIDung\SystemControl\bin\SystemControl.dll.config
+D:\Website\DoAnAIDung\SystemControl\bin\SystemControl.dll
+D:\Website\DoAnAIDung\SystemControl\bin\SystemControl.pdb
+D:\Website\DoAnAIDung\SystemControl\obj\Debug\SystemControl.csproj.AssemblyReference.cache
+D:\Website\DoAnAIDung\SystemControl\obj\Debug\SystemControl.csproj.CoreCompileInputs.cache
+D:\Website\DoAnAIDung\SystemControl\obj\Debug\SystemControl.dll
+D:\Website\DoAnAIDung\SystemControl\obj\Debug\SystemControl.pdb
+D:\DoAnAIDung (2)\SystemControl\bin\SystemControl.dll.config
+D:\DoAnAIDung (2)\SystemControl\bin\SystemControl.dll
+D:\DoAnAIDung (2)\SystemControl\bin\SystemControl.pdb
+D:\DoAnAIDung (2)\SystemControl\obj\Debug\SystemControl.csproj.AssemblyReference.cache
+D:\DoAnAIDung (2)\SystemControl\obj\Debug\SystemControl.csproj.CoreCompileInputs.cache
+D:\DoAnAIDung (2)\SystemControl\obj\Debug\SystemControl.dll
+D:\DoAnAIDung (2)\SystemControl\obj\Debug\SystemControl.pdb

@@ -1,0 +1,544 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoAnAIDung (2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\edittextinternal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\edittextinternal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\edittextinternal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\edittextinternal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|d:\\doanaidung (2)\\website\\view\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\usercontrol\\navsidebar.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\usercontrol\\navsidebar.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\object\\categorys.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\object\\categorys.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\object\\categorys.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\object\\categorys.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textshowall.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textshowall.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textscontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textscontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textinternals.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textinternals.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\internal\\videos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\internal\\videos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\internal\\videos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\internal\\videos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\usercontrol\\navsidebar.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\usercontrol\\navsidebar.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\navtext.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\navtext.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\navtext.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\navtext.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\internal\\tabdocument.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\internal\\tabdocument.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\internal\\tabdocument.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\internal\\tabdocument.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\internal\\documents.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\internal\\documents.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\internal\\documents.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\internal\\documents.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\navtextuser.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\navtextuser.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textinternaldetail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textinternaldetail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\personal\\documents.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\personal\\documents.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textscontrol.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textscontrol.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textinternals.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textinternals.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\view\\text\\textshowall.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\view\\text\\textshowall.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|D:\\DoAnAIDung (2)\\website\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{19806967-EA9D-40DE-AAA2-49A993566C9B}|http://localhost:62831|solutionrelative:website\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Xml\\Schemas\\1033\\DotNetConfig.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TextsControl.ascx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextsControl.ascx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextsControl.ascx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextsControl.ascx",
+              "RelativeToolTip": "Website\\View\\Text\\TextsControl.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-05-12T04:13:00.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TextShowAll.ascx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextShowAll.ascx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextShowAll.ascx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextShowAll.ascx",
+              "RelativeToolTip": "Website\\View\\Text\\TextShowAll.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-05-12T04:18:35.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MasterPage.master",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\MasterPage.master",
+              "RelativeDocumentMoniker": "Website\\View\\MasterPage.master",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\MasterPage.master",
+              "RelativeToolTip": "Website\\View\\MasterPage.master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-12T02:53:12.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TextInternals.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextInternals.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextInternals.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextInternals.aspx.cs",
+              "RelativeToolTip": "Website\\View\\Text\\TextInternals.aspx.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAgwB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T02:48:40.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MasterPage.master.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\MasterPage.master.cs",
+              "RelativeDocumentMoniker": "Website\\View\\MasterPage.master.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\MasterPage.master.cs",
+              "RelativeToolTip": "Website\\View\\MasterPage.master.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAADwv2UAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:13:41.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditTextInternal.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\EditTextInternal.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\EditTextInternal.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\EditTextInternal.aspx",
+              "RelativeToolTip": "Website\\View\\Text\\EditTextInternal.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-17T08:54:50.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditTextInternal.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\EditTextInternal.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\EditTextInternal.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\EditTextInternal.aspx.cs",
+              "RelativeToolTip": "Website\\View\\Text\\EditTextInternal.aspx.cs",
+              "ViewState": "AQIAAMMAAAAAAAAAAAAgwOUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:48:47.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NavSidebar.ascx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\UserControl\\NavSidebar.ascx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\UserControl\\NavSidebar.ascx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\UserControl\\NavSidebar.ascx.cs",
+              "RelativeToolTip": "Website\\View\\UserControl\\NavSidebar.ascx.cs",
+              "ViewState": "AQIAAEsBAAAAAAAAAAAAAJIBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T01:52:51.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\Login.aspx",
+              "RelativeDocumentMoniker": "Website\\Login.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\Login.aspx",
+              "RelativeToolTip": "Website\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-13T02:45:47.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\Login.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\Login.aspx.cs",
+              "RelativeToolTip": "Website\\Login.aspx.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAQwDwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:07:05.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Categorys.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Object\\Categorys.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Object\\Categorys.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Object\\Categorys.aspx.cs",
+              "RelativeToolTip": "Website\\View\\Object\\Categorys.aspx.cs",
+              "ViewState": "AQIAAG4BAAAAAAAAAAAgwJABAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:51:20.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Categorys.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Object\\Categorys.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Object\\Categorys.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Object\\Categorys.aspx",
+              "RelativeToolTip": "Website\\View\\Object\\Categorys.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-14T07:10:02.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NavSidebar.ascx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\UserControl\\NavSidebar.ascx",
+              "RelativeDocumentMoniker": "Website\\View\\UserControl\\NavSidebar.ascx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\UserControl\\NavSidebar.ascx",
+              "RelativeToolTip": "Website\\View\\UserControl\\NavSidebar.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-05-13T02:13:21.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TabDocument.ascx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\TabDocument.ascx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Internal\\TabDocument.ascx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\TabDocument.ascx.cs",
+              "RelativeToolTip": "Website\\View\\Internal\\TabDocument.ascx.cs",
+              "ViewState": "AQIAANEAAAAAAAAAAAAgwPMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T09:02:57.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\Default.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\Default.aspx.cs",
+              "RelativeToolTip": "Website\\Default.aspx.cs",
+              "ViewState": "AQIAAH4BAAAAAAAAAADwv54BAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T02:56:26.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\Default.aspx",
+              "RelativeDocumentMoniker": "Website\\Default.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\Default.aspx",
+              "RelativeToolTip": "Website\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-12T02:11:12.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TextInternals.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextInternals.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextInternals.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextInternals.aspx",
+              "RelativeToolTip": "Website\\View\\Text\\TextInternals.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-12T02:48:09.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NavText.ascx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\NavText.ascx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\NavText.ascx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\NavText.ascx.cs",
+              "RelativeToolTip": "Website\\View\\Text\\NavText.ascx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:11:54.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Videos.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Videos.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Internal\\Videos.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Videos.aspx.cs",
+              "RelativeToolTip": "Website\\View\\Internal\\Videos.aspx.cs",
+              "ViewState": "AQIAAJoAAAAAAAAAAAAwwK8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T11:15:53.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Videos.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Videos.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Internal\\Videos.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Videos.aspx",
+              "RelativeToolTip": "Website\\View\\Internal\\Videos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-17T11:15:26.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NavText.ascx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\NavText.ascx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\NavText.ascx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\NavText.ascx",
+              "RelativeToolTip": "Website\\View\\Text\\NavText.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-05-18T07:07:09.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TextInternalDetail.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextInternalDetail.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextInternalDetail.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextInternalDetail.aspx",
+              "RelativeToolTip": "Website\\View\\Text\\TextInternalDetail.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-18T06:47:52.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Documents.aspx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Documents.aspx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Internal\\Documents.aspx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Documents.aspx.cs",
+              "RelativeToolTip": "Website\\View\\Internal\\Documents.aspx.cs",
+              "ViewState": "AQIAAIsAAAAAAAAAAAAowKIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T01:48:21.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TabDocument.ascx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\TabDocument.ascx",
+              "RelativeDocumentMoniker": "Website\\View\\Internal\\TabDocument.ascx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\TabDocument.ascx",
+              "RelativeToolTip": "Website\\View\\Internal\\TabDocument.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-06-17T09:02:42.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Documents.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Documents.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Internal\\Documents.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Internal\\Documents.aspx",
+              "RelativeToolTip": "Website\\View\\Internal\\Documents.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-21T01:35:35.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Global.asax",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\Global.asax",
+              "RelativeDocumentMoniker": "Website\\Global.asax",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\Global.asax",
+              "RelativeToolTip": "Website\\Global.asax",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000179|",
+              "WhenOpened": "2026-06-04T04:07:16.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DotNetConfig.xsd",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Xml\\Schemas\\1033\\DotNetConfig.xsd",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Xml\\Schemas\\1033\\DotNetConfig.xsd",
+              "ViewState": "AQIAADYEAAAAAAAAAAAkwMsFAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-05-11T03:25:23.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NavTextUser.ascx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\NavTextUser.ascx",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\NavTextUser.ascx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\NavTextUser.ascx",
+              "RelativeToolTip": "Website\\View\\Text\\NavTextUser.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-05-18T07:09:37.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Documents.aspx",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Personal\\Documents.aspx",
+              "RelativeDocumentMoniker": "Website\\View\\Personal\\Documents.aspx",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Personal\\Documents.aspx",
+              "RelativeToolTip": "Website\\View\\Personal\\Documents.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T04:14:30.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TextsControl.ascx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextsControl.ascx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextsControl.ascx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextsControl.ascx.cs",
+              "RelativeToolTip": "Website\\View\\Text\\TextsControl.ascx.cs",
+              "ViewState": "AQIAAEsBAAAAAAAAAAAYwFIBAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:13:07.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TextShowAll.ascx.cs",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextShowAll.ascx.cs",
+              "RelativeDocumentMoniker": "Website\\View\\Text\\TextShowAll.ascx.cs",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\View\\Text\\TextShowAll.ascx.cs",
+              "RelativeToolTip": "Website\\View\\Text\\TextShowAll.ascx.cs",
+              "ViewState": "AQIAANUAAAAAAAAAAAAkwOUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:18:42.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DoAnAIDung (2)\\Website\\Web.config",
+              "RelativeDocumentMoniker": "Website\\Web.config",
+              "ToolTip": "D:\\DoAnAIDung (2)\\Website\\Web.config",
+              "RelativeToolTip": "Website\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-06T01:10:58.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
